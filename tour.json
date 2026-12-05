@@ -1,0 +1,472 @@
+{
+  "camera_radius": 0.18,
+  "stations": [
+    {
+      "id": 1,
+      "p": [
+        38,
+        -47,
+        37
+      ],
+      "look": [
+        -1,
+        0,
+        3
+      ],
+      "path": [
+        [
+          38,
+          -47,
+          37
+        ],
+        [
+          38,
+          -47,
+          37
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Vue aérienne générale",
+          "body": "Cette restitution propose l’état ancien documenté de Dar al-Makhzen à Larache. Les volumes sont conservés depuis la V005.1. L’échelle et plusieurs implantations restent incertaines."
+        },
+        "ar": {
+          "title": "منظر جوي عام",
+          "body": "يقترح هذا النموذج إعادة تصور الحالة القديمة الموثقة لدار المخزن بالعرائش. حُفظت الكتل المعمارية من النسخة السابقة، مع بقاء المقياس وبعض المواضع غير مؤكدة."
+        },
+        "es": {
+          "title": "Vista aérea general",
+          "body": "Esta restitución propone el estado antiguo documentado de Dar al-Makhzen en Larache. Se conservan los volúmenes de V005.1; la escala y algunas posiciones siguen siendo inciertas."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "p": [
+        -23,
+        -2,
+        7
+      ],
+      "look": [
+        -14,
+        0,
+        4
+      ],
+      "path": [
+        [
+          38,
+          -47,
+          37
+        ],
+        [
+          -23,
+          -16,
+          24
+        ],
+        [
+          -23,
+          -2,
+          7
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Les murailles",
+          "body": "La pierre ocre s’inspire de la photographie de référence du portail. L’appareillage et les couleurs sont des choix artistiques, non une identification certaine des matériaux historiques."
+        },
+        "ar": {
+          "title": "الأسوار",
+          "body": "تستلهم درجات الحجر المغرة صورة البوابة المرجعية. ترتيب الأحجار والألوان اختيارات فنية، وليست تحديداً مؤكداً لمواد البناء التاريخية."
+        },
+        "es": {
+          "title": "Las murallas",
+          "body": "La piedra ocre se inspira en la fotografía de referencia del portal. El aparejo y los colores son elecciones artísticas, no una identificación segura de los materiales históricos."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "p": [
+        -9.03,
+        -9.3,
+        1.65
+      ],
+      "look": [
+        -9.03,
+        -7.0,
+        3
+      ],
+      "path": [
+        [
+          -23,
+          -2,
+          7
+        ],
+        [
+          -23,
+          -14,
+          22
+        ],
+        [
+          -9.03,
+          -9.3,
+          22
+        ],
+        [
+          -9.03,
+          -9.3,
+          1.65
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Approche du portail",
+          "body": "Le portail reprend la silhouette du dessin ancien. Ses encadrements et sa couverture sont conservés. Les tuiles vertes vernissées sont un choix de restitution demandé, non une certitude documentaire."
+        },
+        "ar": {
+          "title": "الاقتراب من البوابة",
+          "body": "تحافظ البوابة على هيئتها المستمدة من الرسم القديم. القرميد الأخضر المزجج اختيار فني مطلوب لإعادة التصور، وليس حقيقة موثقة بشكل قاطع."
+        },
+        "es": {
+          "title": "Aproximación al portal",
+          "body": "El portal mantiene la silueta del dibujo antiguo. Sus molduras y cubierta se conservan. Las tejas verdes vidriadas son una elección solicitada, no una certeza documental."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "p": [
+        -9.03,
+        -5.5,
+        1.65
+      ],
+      "look": [
+        -9,
+        -3,
+        2
+      ],
+      "path": [
+        [
+          -9.03,
+          -9.3,
+          1.65
+        ],
+        [
+          -9.03,
+          -5.5,
+          1.65
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Franchissement du portail",
+          "body": "La fermeture est masquée pendant la visite. Le trajet de caméra franchit l’ouverture existante sans modifier sa forme. Le raccord exact des annexes reste à préciser."
+        },
+        "ar": {
+          "title": "عبور البوابة",
+          "body": "تُخفى مصراع البوابة أثناء الجولة. تعبر الكاميرا الفتحة الموجودة دون تغيير شكلها. وتبقى العلاقة الدقيقة بالمباني الملحقة بحاجة إلى توضيح."
+        },
+        "es": {
+          "title": "Cruce del portal",
+          "body": "La hoja se oculta durante la visita. La cámara cruza la abertura existente sin modificar su forma. La relación exacta con los anexos sigue pendiente."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "p": [
+        0.27,
+        4,
+        1.65
+      ],
+      "look": [
+        0.27,
+        7,
+        2.3
+      ],
+      "path": [
+        [
+          0.27,
+          4,
+          1.65
+        ]
+      ],
+      "transition": "fade",
+      "collision_checked": false,
+      "note": "Changement de point de vue par fondu : liaison continue non validee; aucune traversee de paroi animee",
+      "text": {
+        "fr": {
+          "title": "Découverte du patio",
+          "body": "Un fondu change le point de vue : la liaison continue depuis le portail n’est pas validée. Le patio présente les arcades et galeries restituées, dont certains profils et niveaux restent hypothétiques."
+        },
+        "ar": {
+          "title": "اكتشاف الفناء",
+          "body": "يتغير موضع النظر بتلاشٍ تدريجي لأن اتصال المسار بالبوابة غير مثبت. تظهر أروقة الفناء وأقواسه المعاد تصورها، وتبقى بعض أشكالها ومناسيبها افتراضية."
+        },
+        "es": {
+          "title": "Descubrimiento del patio",
+          "body": "Un fundido cambia el punto de vista: la conexión continua desde el portal no está validada. El patio muestra arcos y galerías cuyos perfiles y niveles son parcialmente hipotéticos."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "p": [
+        -3.8,
+        4,
+        1.65
+      ],
+      "look": [
+        -3.8,
+        7,
+        2
+      ],
+      "path": [
+        [
+          0.27,
+          4,
+          1.65
+        ],
+        [
+          -3.8,
+          4,
+          1.65
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Les galeries",
+          "body": "Les enduits clairs se distinguent de la pierre apparente. Les passages du parcours sont contrôlés pour la caméra, sans constituer une validation historique de toutes les circulations."
+        },
+        "ar": {
+          "title": "الأروقة",
+          "body": "تتميز طبقات الجير الفاتحة عن الحجر الظاهر. فُحصت ممرات مسار الكاميرا، لكن ذلك لا يثبت تاريخياً صحة جميع مسالك الحركة."
+        },
+        "es": {
+          "title": "Las galerías",
+          "body": "Los enlucidos claros se diferencian de la piedra vista. Se han comprobado los pasos de la cámara, sin validar históricamente todas las circulaciones."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "p": [
+        0.27,
+        10,
+        1.65
+      ],
+      "look": [
+        2,
+        9,
+        2
+      ],
+      "path": [
+        [
+          -3.6500000953674316,
+          3.9000000953674316,
+          1.649999976158142
+        ],
+        [
+          -0.5,
+          7.050000190734863,
+          1.649999737739563
+        ],
+        [
+          0.20000000298023224,
+          9.850000381469727,
+          1.649999976158142
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Un espace intérieur accessible",
+          "body": "Cette salle est présentée sans lui attribuer une fonction non documentée. Aucun mobilier, zellige ou décor supplémentaire n’a été ajouté."
+        },
+        "ar": {
+          "title": "فضاء داخلي متاح",
+          "body": "تُعرض هذه القاعة دون إسناد وظيفة غير موثقة إليها. لم تُضف أثاثات أو زخارف أو زليج غير موثق."
+        },
+        "es": {
+          "title": "Un espacio interior accesible",
+          "body": "Esta sala se presenta sin atribuirle una función no documentada. No se han añadido muebles, zócalos decorativos ni otros ornamentos."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "p": [
+        19,
+        -16,
+        11
+      ],
+      "look": [
+        7,
+        -2,
+        4.4
+      ],
+      "path": [
+        [
+          0.20000000298023224,
+          9.850000381469727,
+          1.649999976158142
+        ],
+        [
+          0.20000000298023224,
+          3.9000000953674316,
+          1.649999976158142
+        ],
+        [
+          0.27,
+          4,
+          22
+        ],
+        [
+          19,
+          -16,
+          22
+        ],
+        [
+          19,
+          -16,
+          11
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Escaliers et terrasses",
+          "body": "La caméra ressort par l’ouverture du patio pour présenter les escaliers et les terrasses depuis le haut. Ce déplacement aérien n’est pas un parcours piéton sur les escaliers."
+        },
+        "ar": {
+          "title": "السلالم والأسطح",
+          "body": "تصعد الكاميرا عبر فتحة الفناء لعرض السلالم والأسطح من الأعلى. هذا انتقال جوي للعرض، وليس مساراً للمشي فوق السلالم."
+        },
+        "es": {
+          "title": "Escaleras y terrazas",
+          "body": "La cámara sale por la abertura del patio para mostrar escaleras y terrazas desde arriba. Este desplazamiento aéreo no representa un recorrido peatonal por las escaleras."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "p": [
+        -20,
+        -12,
+        18
+      ],
+      "look": [
+        -12.8,
+        -5.8,
+        13
+      ],
+      "path": [
+        [
+          19,
+          -16,
+          11
+        ],
+        [
+          19,
+          -16,
+          24
+        ],
+        [
+          -20,
+          -12,
+          24
+        ],
+        [
+          -20,
+          -12,
+          18
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "La tour et sa toiture verte",
+          "body": "La toiture pyramidale conserve exactement son volume et sa pente. Le relief des tuiles cylindriques est simulé en surface pour garder un modèle léger. Seuls ce toit et l’auvent du portail portent des tuiles vertes."
+        },
+        "ar": {
+          "title": "البرج وسقفه الأخضر",
+          "body": "يحافظ السقف الهرمي على حجمه وميله تماماً. يُحاكى بروز القرميد الأسطواني على السطح لتخفيف النموذج. يقتصر القرميد الأخضر على هذا السقف ومظلة البوابة."
+        },
+        "es": {
+          "title": "La torre y su cubierta verde",
+          "body": "La cubierta piramidal conserva su volumen y pendiente. El relieve cilíndrico de las tejas se simula en la superficie para mantener un modelo ligero. Sólo este tejado y el del portal llevan tejas verdes."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "p": [
+        32,
+        -42,
+        26
+      ],
+      "look": [
+        -1,
+        0,
+        4
+      ],
+      "path": [
+        [
+          -20,
+          -12,
+          18
+        ],
+        [
+          -20,
+          -12,
+          26
+        ],
+        [
+          32,
+          -42,
+          26
+        ]
+      ],
+      "transition": "travel",
+      "collision_checked": true,
+      "note": "Trajet camera controle avec marge 0.18 unite de travail",
+      "text": {
+        "fr": {
+          "title": "Panorama final",
+          "body": "Cette visite distingue les éléments documentés, déduits et hypothétiques. La tour de l’horloge espagnole est exclue. Vous pouvez revenir à la navigation libre et consulter les cinq champs de certitude de chaque objet."
+        },
+        "ar": {
+          "title": "المشهد الختامي",
+          "body": "تميّز الجولة بين العناصر الموثقة والمستنتجة والافتراضية. برج الساعة الإسباني غير مدرج. يمكن العودة إلى التصفح الحر وقراءة درجات اليقين الخمس لكل عنصر."
+        },
+        "es": {
+          "title": "Panorama final",
+          "body": "La visita distingue elementos documentados, deducidos e hipotéticos. Se excluye la torre del reloj española. Puede volver a la navegación libre y consultar los cinco campos de certeza de cada objeto."
+        }
+      }
+    }
+  ],
+  "grid_nodes_examined": 1050,
+  "scope": "Camera uniquement; geometrie heritee non certifiee. Porte masquee pour la visite."
+}
