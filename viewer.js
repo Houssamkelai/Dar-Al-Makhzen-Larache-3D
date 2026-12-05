@@ -6,7 +6,21 @@ const $=id=>document.getElementById(id),canvas=$('canvas'),host=$('scene');
 canvas.tabIndex=0;
 const scene=new THREE.Scene();scene.background=new THREE.Color('#e6decd');
 const camera=new THREE.PerspectiveCamera(45,1,.05,400);
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+let renderer;
+try { renderer=new THREE.WebGLRenderer({canvas,antialias:true}); }
+catch {
+  const notice={
+    fr:'La visite 3D nécessite WebGL 2. Ouvrez cette page dans un navigateur compatible avec WebGL activé. Le dossier de la visite reste accessible.',
+    es:'La visita 3D requiere WebGL 2. Abra esta página en un navegador compatible con WebGL activado. La documentación sigue disponible.',
+    ar:'تتطلب الجولة ثلاثية الأبعاد WebGL 2. افتح هذه الصفحة في متصفح متوافق مع تفعيل WebGL. يظل الملف التوثيقي متاحاً.'
+  };
+  const show=()=>{translate();$('error').textContent=notice[$('language').value]||notice.fr;};
+  $('error').style.display='block';$('error').setAttribute('role','status');$('touch').style.display='none';
+  document.querySelectorAll('main button, main select, main input, #fullscreen').forEach(el=>el.disabled=true);
+  $('language').onchange=show; show();
+}
+if(renderer){
+
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.25;
 renderer.shadowMap.enabled=innerWidth>800;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
 scene.add(new THREE.HemisphereLight(0xfff7e6,0xb39161,2.4));
@@ -42,3 +56,5 @@ for(const b of document.querySelectorAll('[data-key]')){b.addEventListener('poin
 translate();$('help').textContent=t('orbitHelp');$('status').textContent=t('loading');
 let lastDraw=0;
 function animate(time){requestAnimationFrame(animate);if(time-lastDraw<33)return;lastDraw=time;const dt=Math.min((time-last)/1000,.15);last=time;if(guide?.active)guide.update(dt);else{move(dt);if(!walking)controls.update();}renderer.render(scene,camera);}requestAnimationFrame(animate);
+
+}
